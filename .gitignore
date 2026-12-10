@@ -1,0 +1,10 @@
+.env*
+!.env.example
+node_modules/
+.runtime/
+dist/
+*.log
+
+.DS_Store
+coverage/
+*.tmp
